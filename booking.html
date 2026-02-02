@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+
+<meta charset="UTF-8">
+
+<!-- جعل الموقع متجاوب مع جميع الشاشات -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>LOVING HOMES | العروض</title>
+
+<!-- ربط ملف التنسيقات -->
+<link rel="stylesheet" href="style.css">
+<link rel="icon" type="image/png" href="img/شعار موقع الفندق.png">
+
+</head>
+<body>
+
+<!-- ========== شريط الإعدادات ========== -->
+<div class="top-settings">
+
+<!-- زر تكبير الخط -->
+<button onclick="changeFontSize('increase')">A+</button>
+
+<!-- زر تصغير الخط -->
+<button onclick="changeFontSize('decrease')">A-</button>
+
+<!-- زر تغيير النمط -->
+<button onclick="toggleTheme()">تغيير النمط</button>
+
+</div>
+
+<!-- ========== الهيدر وشريط التنقل ========== -->
+<header>
+
+<!-- الشعار واسم الموقع -->
+<div class="logo">
+
+<!-- صورة الشعار -->
+<img src="img/شعار موقع الفندق.png" alt="شعار الموقع">
+
+<!-- اسم الموقع -->
+<h1>LOVING HOMES</h1>
+
+</div>
+
+<!-- روابط الصفحات -->
+<nav>
+<a href="home.html">الرئيسية</a>
+<a href="rooms.html">الغرف</a>
+<a href="restaurant.html">المطعم</a>
+<a href="facilities.html">المرافق</a>
+<a href="offers.html">العروض</a>
+<a href="gallery.html">المعرض</a>
+<a href="location.html">الموقع</a>
+<a href="booking.html">الحجز</a>
+<a href="contact.html">اتصل بنا</a>
+</nav>
+
+</header>
+
+<h2>الحجز</h2>
+
+<div class="booking-section">
+  <input type="text" placeholder="الاسم">
+  <input type="tel" placeholder="رقم الهاتف">
+  <input type="date">
+  <input type="date">
+  <button class="booking-btn">تأكيد الحجز</button>
+</div>
+
+
+<footer>جميع الحقوق محفوظة</footer>
+</body>
+</html>

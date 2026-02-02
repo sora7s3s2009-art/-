@@ -1,0 +1,359 @@
+/* إزالة الهوامش الافتراضية */
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: Arial;
+}
+
+/* تنسيق الجسم العام */
+body{
+font-size:14px;
+background:#ffffff;
+color:#000000;
+}
+
+/* الوضع الليلي */
+body.dark{
+background:#121212;
+color:#ffffff;
+}
+
+/* ========== شريط الإعدادات ========== */
+.top-settings{
+background:#222;
+padding:6px;
+text-align:right;
+}
+
+.top-settings button{
+padding:5px 10px;
+cursor:pointer;
+}
+
+/* ========== الهيدر ========== */
+header{
+background:#1b4d3e;
+color:white;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px;
+}
+
+/* الشعار */
+.logo{
+display:flex;
+align-items:center;
+gap:10px;
+}
+
+.logo img{
+width:50px;
+height:50px;
+object-fit:contain;
+}
+
+/* روابط التنقل */
+nav a{
+color:white;
+text-decoration:none;
+margin:0 8px;
+}
+
+nav a:hover{
+text-decoration:underline;
+}
+
+/* ========== السلايدر ========== */
+/* صندوق السلايدر */
+.hero {
+    width: 100%;
+    height: 500px;        
+    overflow: hidden;
+    position: relative;
+}
+
+/* صورة السلايدر */
+#slider {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;   /* أهم سطر */
+}
+
+
+/* النص فوق الصورة */
+.hero-text {
+  position: absolute; /* لتثبيت النص فوق الصورة */
+  top: 20%; /* المسافة من أعلى الصورة */
+  right: 10%; /* المحاذاة من الجهة اليمنى */
+  color: white; /* لون النص، اختاري مناسب للخلفية */
+  font-size: 20px; /* حجم الخط */
+  text-align: left; /* محاذاة النص لليمين */
+  line-height: 1.5; /* تباعد الأسطر لتحسين القراءة */
+  max-width: 80%; /* عرض النص لا يتجاوز 80% من الصورة */
+  font-family: Arial, sans-serif; /* الخط */
+  background-color: rgba(0, 0, 0, 0.4); /* خلفية شبه شفافة لتوضيح النص */
+  padding: 10px; /* مسافة داخل الصندوق */
+  border-radius: 8px; /* حواف مدورة */
+}
+
+/* ========== قسم النبذة ========== */
+.about{
+padding:40px;
+text-align:center;
+}
+
+.about h2{
+margin-bottom:15px;
+}
+
+
+/* ===============================
+   عنوان الصفحة
+================================ */
+h2 {
+    text-align: center;
+    margin: 40px 0 20px;
+    color: #222;
+    font-size: 32px;
+}
+
+/* ===============================
+   قسم الكروت (الغرف)
+================================ */
+.section.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+    padding: 20px 40px 60px;
+}
+
+/* الكرت */
+.card {
+    background-color: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card img {
+    width: 500px;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card h3 {
+    margin: 15px 0 5px;
+    color: #333;
+    font-size: 22px;
+}
+
+.card p {
+    color: #c9a14a;
+    font-size: 18px;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.card button {
+    background-color: #c9a14a;
+    border: none;
+    color: #fff;
+    padding: 10px 25px;
+    margin-bottom: 20px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.card button:hover {
+    background-color: #b08c3c;
+}
+
+/* ===============================
+   الفوتر
+================================ */
+footer {
+    background-color: #222;
+    color: #fff;
+    text-align: center;
+    padding: 15px;
+    font-size: 14px;
+}
+
+/* ===============================
+   تصميم متجاوب
+================================ */
+@media (max-width: 768px) {
+    header {
+        text-align: center;
+    }
+
+    .logo {
+        justify-content: center;
+    }
+
+    nav {
+        justify-content: center;
+    }
+}
+
+/* تنسيق قسم الخريطة */
+.map-section{
+padding:40px;
+text-align:center;
+}
+
+/* شكل الخريطة */
+.map-section iframe{
+border-radius:10px;
+margin-bottom:15px;
+}
+
+/* زر فتح الخريطة */
+.map-btn{
+display:inline-block;
+padding:10px 20px;
+background:#1b4d3e;
+color:white;
+text-decoration:none;
+border-radius:6px;
+font-size:16px;
+}
+
+.map-btn:hover{
+background:#146b54;
+}
+
+/* ===== صفحة اتصل بنا فقط ===== */
+
+/* عنوان الصفحة */
+.contact-section h2{
+    text-align:center;
+    font-size:26px;
+    margin-top:30px;
+    color:#333;
+}
+
+/* ====== صندوق النموذج ====== */
+.section{
+    max-width:450px;        /* أقصى عرض للصندوق */
+    background:white;       /* لون الخلفية */
+    padding:25px;           /* مسافة داخلية */
+    border-radius:10px;     /* زوايا دائرية */
+    box-shadow:0 0 10px rgba(0,0,0,0.1); /* ظل خفيف */
+}
+
+/* ====== الحقول النصية ====== */
+input, textarea{
+    width:100%;             /* بعرض الصندوق */
+    padding:10px;           /* مسافة داخلية */
+    margin-bottom:12px;     /* مسافة أسفل كل حقل */
+    border:1px solid #ccc;  /* إطار رمادي */
+    border-radius:6px;      /* تدوير الزوايا */
+    font-size:14px;         /* حجم الخط */
+}
+
+/* زر الإرسال فقط */
+.send-btn{
+    width:100%;
+    background:#008cba;
+    color:white;
+    padding:10px;
+    border:none;
+    border-radius:6px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+/* تأثير المرور */
+.send-btn:hover{
+    background:#005f7a;
+}
+
+/* ====== قسم الخريطة فقط ====== */
+.map-section{
+    max-width:900px;        /* أقصى عرض للقسم */
+    margin:40px auto;       /* توسيط في الصفحة */
+    padding:20px;
+    background:white;       /* خلفية بيضاء */
+    border-radius:10px;     /* زوايا دائرية */
+    box-shadow:0 0 15px rgba(0,0,0,0.1); /* ظل خفيف */
+    text-align:center;
+}
+
+/* عنوان القسم داخل الخريطة */
+.map-section h2{
+    font-size:26px;
+    color:#333;
+    margin-bottom:20px;
+}
+
+/* زر فتح خرائط Google */
+.map-btn{
+    display:inline-block;
+    margin-top:15px;
+    padding:10px 20px;
+    background:#008cba;
+    color:white;
+    text-decoration:none;
+    border-radius:6px;
+    font-size:16px;
+    transition:background 0.3s;
+}
+
+/* تأثير المرور على الزر */
+.map-btn:hover{
+    background:#005f7a;
+}
+
+/* ====== قسم الحجز فقط ====== */
+.booking-section{
+    max-width:450px;               /* أقصى عرض */
+    margin:40px auto;              /* توسيط القسم */
+    background:white;              /* خلفية بيضاء */
+    padding:25px;                  /* مسافة داخلية */
+    border-radius:10px;            /* زوايا دائرية */
+    box-shadow:0 0 10px rgba(0,0,0,0.1); /* ظل خفيف */
+    text-align:center;
+}
+
+/* الحقول داخل قسم الحجز */
+.booking-section input{
+    width:100%;
+    padding:10px;
+    margin-bottom:12px;
+    border:1px solid #ccc;
+    border-radius:6px;
+    font-size:14px;
+}
+
+.booking-section input:focus{
+    outline:none;
+    border-color:#008cba;
+}
+
+/* زر تأكيد الحجز */
+.booking-btn{
+    width:100%;
+    background:#008cba;
+    color:white;
+    padding:10px;
+    border:none;
+    border-radius:6px;
+    font-size:16px;
+    cursor:pointer;
+    transition:background 0.3s;
+}
+
+.booking-btn:hover{
+    background:#005f7a;
+}
+
